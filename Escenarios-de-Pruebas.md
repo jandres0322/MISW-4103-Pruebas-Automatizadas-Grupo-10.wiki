@@ -2,10 +2,10 @@
 
 | ID        | Escenario               | Funcionalidad                                 | Tipo de escenario  |
 |-----------|------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------- |
-| EP-001    | Crear cuenta en Ghost con campos del registro vacios     | Crear Cuenta en Ghost | Negativo  |
+| EP-001    | Crear cuenta en Ghost con los campos diligenciados correctamente     | Crear Cuenta en Ghost | Positivo  |
 | EP-002    | Crear cuenta en Ghost con correo electronico invalido     | Crear Cuenta en Ghost | Negativo  |
 | EP-003    | Crear cuenta en Ghost con contraseña menor a 3 caracteres     | Crear Cuenta en Ghost | Negativo  |
-| EP-004    | Crear cuenta en Ghost con los campos diligenciados correctamente     | Crear Cuenta en Ghost | Positivo  |
+| EP-004    | Crear cuenta en Ghost con campos del registro vacíos     | Crear Cuenta en Ghost | Negativo  |
 | EP-005    | Crear pagina sin agregar el titulo de la página     | Crear pagina | Negativo  |
 | EP-006    | Crear pagina diligenciado todos los campos correctamente     | Crear pagina | Positivo  |
 | EP-007    | Crear tag con campos invalidos     | Gestionar tag | Negativo  |
