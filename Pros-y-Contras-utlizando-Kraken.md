@@ -11,3 +11,9 @@ Kraken es una herramienta popular para la automatización de pruebas E2E (end-to
 * La estructura fácil  de carpetas y la lógica  de donde se deben ejecutar los feactures nos aprecio sencillos , ademas de utilizar archivos de propiedades tipo json facilita el desarrollo. 
 
 * Una super ventaja que no conocíamos es que es de código abierto, Kraken es gratuito y tiene una comunidad que puede aportar soporte y nuevas funcionalidades.
+
+## Contra de Kraken
+
+* Si vemos necesario tener una curva mas amplia de aprendizaje en Gherkin y adopater un poco mas la mentalidad BDD en todo el equipo.
+
+* 
