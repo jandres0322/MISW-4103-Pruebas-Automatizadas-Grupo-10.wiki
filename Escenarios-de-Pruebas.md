@@ -7,7 +7,7 @@
 | EP-003    | Crear cuenta en Ghost con contraseña menor a 3 caracteres     | Crear Cuenta en Ghost | Negativo  |Realizado| Realizado |
 | EP-004    | Crear cuenta en Ghost con campos del registro vacíos     | Crear Cuenta en Ghost | Negativo  |Realizado|Realizado |
 | EP-005    | Crear pagina sin agregar el titulo de la página     | Crear pagina | Negativo  || Realizado |
-| EP-006    | Crear pagina diligenciado todos los campos correctamente     | Crear pagina | Positivo  || |
+| EP-006    | Crear pagina diligenciado todos los campos correctamente     | Crear pagina | Positivo  || Realizado |
 | EP-007    | Crear tag con campos invalidos     | Gestionar tag | Negativo  || |
 | EP-008    | Crear tag con campo de color invalido     | Gestionar tag | Negativo  || |
 | EP-009    | Crear tag con los campos diligenciados correctamente     | Gestionar tag | Positivo  |Realizado| |
