@@ -11,7 +11,7 @@
 | EP-007    | Crear tag con campos invalidos     | Gestionar tag | Negativo  |Realizado| Realizado |
 | EP-008    | Crear tag con campo de color invalido     | Gestionar tag | Negativo  |Realizado| Realizado |
 | EP-009    | Crear tag con los campos diligenciados correctamente     | Gestionar tag | Positivo  |Realizado| Realizado |
-| EP-010    | Escribir un post sin agregar el titulo del post     | Crear post | Negativo  ||Realizado |
+| EP-010    | Escribir un post sin agregar el titulo del post     | Crear post | Negativo  |Realizado|Realizado |
 | EP-011    | Escribir un post con todos los campos diligenciados pero programado     | Crear post | Positivo  || Realizado |
 | EP-012    | Crear un post con todos los campos diligenciados     | Crear post | Positivo  | Realizado| Realizado |
 | EP-013    | Escribir un post con todos los campos diligenciados agregando una imagen desde el dispositivo       | Crear post | Positivo |Realizado| |
