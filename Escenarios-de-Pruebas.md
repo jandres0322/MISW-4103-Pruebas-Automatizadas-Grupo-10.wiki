@@ -6,19 +6,19 @@
 | EP-002    | Crear cuenta en Ghost con correo electronico invalido     | Crear Cuenta en Ghost | Negativo  |Realizado|
 | EP-003    | Crear cuenta en Ghost con contraseña menor a 3 caracteres     | Crear Cuenta en Ghost | Negativo  |Realizado|
 | EP-004    | Crear cuenta en Ghost con campos del registro vacíos     | Crear Cuenta en Ghost | Negativo  |Realizado|
-| EP-005    | Crear pagina sin agregar el titulo de la página     | Crear pagina | Negativo  |Realizado|
-| EP-006    | Crear pagina diligenciado todos los campos correctamente     | Crear pagina | Positivo  |Realizado|
-| EP-007    | Crear tag con campos invalidos     | Gestionar tag | Negativo  |Realizado|
-| EP-008    | Crear tag con campo de color invalido     | Gestionar tag | Negativo  |Realizado|
-| EP-009    | Crear tag con los campos diligenciados correctamente     | Gestionar tag | Positivo  |Realizado|
-| EP-010    | Escribir un post sin agregar el titulo del post     | Crear post | Negativo  |Realizado|
-| EP-011    | Escribir un post con todos los campos diligenciados pero programado     | Crear post | Positivo  |Realizado|
-| EP-012    | Escribir un post con todos los campos diligenciados     | Crear post | Positivo  |Realizado|
-| EP-013    | Escribir un post con todos los campos diligenciados agregando una imagen desde el dispositivo     | Crear post | Positivo |Realizado|
-| EP-014    | Editar post agregando imagen desde unplash     | Editar post | Positivo  |Realizado|
-| EP-015    | Editar post agregando tag creado previamente     | Editar post | Positivo  |Realizado|
+| EP-005    | Crear pagina sin agregar el titulo de la página     | Crear pagina | Negativo  ||
+| EP-006    | Crear pagina diligenciado todos los campos correctamente     | Crear pagina | Positivo  ||
+| EP-007    | Crear tag con campos invalidos     | Gestionar tag | Negativo  ||
+| EP-008    | Crear tag con campo de color invalido     | Gestionar tag | Negativo  ||
+| EP-009    | Crear tag con los campos diligenciados correctamente     | Gestionar tag | Positivo  ||
+| EP-010    | Escribir un post sin agregar el titulo del post     | Crear post | Negativo  ||
+| EP-011    | Escribir un post con todos los campos diligenciados pero programado     | Crear post | Positivo  ||
+| EP-012    | Crear un post con todos los campos diligenciados     | Crear post | Positivo  | Realizado|
+| EP-013    | Escribir un post con todos los campos diligenciados agregando una imagen desde el dispositivo     | Crear post | Positivo ||
+| EP-014    | Editar post agregando imagen desde unplash     | Editar post | Positivo  ||
+| EP-015    | Editar post agregando tag creado previamente     | Editar post | Positivo  ||
 | EP-016    | Crear miembro con campos invalidos     | Crear miembro | Negativo  |Realizado|
-| EP-017    | Crear miembro administrador de manera correcta     | Crear miembro | Positivo  |Realizado|
-| EP-018    | Crear miembro con campos diligenciados correctamente     | Crear miembro | Positivo  |Realizado|
-| EP-019    | Crear miembros mediante el archivo CSV ingresando en el archivo un correo electronico con formato invalido     | Crear miembro | Negativo  |Realizado|
-| EP-020    | Crear dos miembros mediante el archivo CSV     | Crear miembro | Positivo  |Realizado|
+| EP-017    | Crear miembro administrador de manera correcta     | Crear miembro | Positivo  ||
+| EP-018    | Crear miembro con campos diligenciados correctamente     | Crear miembro | Positivo  ||
+| EP-019    | Crear miembros mediante el archivo CSV ingresando en el archivo un correo electronico con formato invalido     | Crear miembro | Negativo  ||
+| EP-020    | Crear dos miembros mediante el archivo CSV     | Crear miembro | Positivo  ||
