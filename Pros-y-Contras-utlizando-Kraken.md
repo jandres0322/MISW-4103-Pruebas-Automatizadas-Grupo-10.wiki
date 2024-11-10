@@ -16,4 +16,4 @@ Kraken es una herramienta popular para la automatización de pruebas E2E (end-to
 
 * Si vemos necesario tener una curva mas amplia de aprendizaje en Gherkin y adopater un poco mas la mentalidad BDD en todo el equipo.
 
-* 
+* Si bien para nuestros escenarios de pruebas no eran muy complejos, creemos que para escenarios complejos puede ser necesarios cambios en algunos elementos específicos de la UI, se puede requerir desarrollos adicionales.
