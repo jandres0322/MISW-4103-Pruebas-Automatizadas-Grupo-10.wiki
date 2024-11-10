@@ -9,7 +9,7 @@
 | EP-005    | Crear pagina sin agregar el titulo de la página     | Crear pagina | Negativo  || Realizado |
 | EP-006    | Crear pagina diligenciado todos los campos correctamente     | Crear pagina | Positivo  || Realizado |
 | EP-007    | Crear tag con campos invalidos     | Gestionar tag | Negativo  || Realizado |
-| EP-008    | Crear tag con campo de color invalido     | Gestionar tag | Negativo  || |
+| EP-008    | Crear tag con campo de color invalido     | Gestionar tag | Negativo  || Realizado |
 | EP-009    | Crear tag con los campos diligenciados correctamente     | Gestionar tag | Positivo  |Realizado| |
 | EP-010    | Escribir un post sin agregar el titulo del post     | Crear post | Negativo  |||
 | EP-011    | Escribir un post con todos los campos diligenciados pero programado     | Crear post | Positivo  ||  |
