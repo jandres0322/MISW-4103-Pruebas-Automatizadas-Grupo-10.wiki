@@ -1,6 +1,6 @@
 # Escenarios de pruebas
 
-| ID        | Escenario               | Funcionalidad                                 | Tipo de escenario  | Estado  |
+| ID        | Escenario               | Funcionalidad                                 | Tipo de escenario  | Estado Kraken  |
 |-----------|------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------- |-----------|
 | EP-001    | Crear cuenta en Ghost con los campos diligenciados correctamente     | Crear Cuenta en Ghost | Positivo  | Realizado|
 | EP-002    | Crear cuenta en Ghost con correo electronico invalido     | Crear Cuenta en Ghost | Negativo  |Realizado|
