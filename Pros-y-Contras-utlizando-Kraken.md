@@ -19,3 +19,5 @@ Kraken es una herramienta popular para la automatización de pruebas E2E (end-to
 * Si bien para nuestros escenarios de pruebas no eran muy complejos, creemos que para escenarios complejos puede ser necesarios cambios en algunos elementos específicos de la UI, se puede requerir desarrollos adicionales.
 
 * Al investigar Kraken  es una herramienta relativamente nueva en comparación con otros frameworks de pruebas, Kraken podría tener menos documentación y recursos disponibles para resolver problemas específicos.
+
+* Nos costo un poco con Gherkin definir los escenarios  de pruebas.
