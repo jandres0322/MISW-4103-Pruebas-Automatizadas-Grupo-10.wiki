@@ -2,10 +2,10 @@
 
 | ID        | Escenario               | Funcionalidad                                 | Tipo de escenario  | Estado Kraken  | Estado Cypress  |
 |-----------|------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------- |-----------|-------|
-| EP-001    | Crear cuenta en Ghost con los campos diligenciados correctamente     | Crear Cuenta en Ghost | Positivo  |  Realizado|Realizado | 
+| EP-001    | Crear cuenta en Ghost con campos del registro vacíos     | Crear Cuenta en Ghost | Negativo  |  Realizado|Realizado | 
 | EP-002    | Crear cuenta en Ghost con correo electronico invalido     | Crear Cuenta en Ghost | Negativo  |Realizado| Realizado |
 | EP-003    | Crear cuenta en Ghost con contraseña menor a 3 caracteres     | Crear Cuenta en Ghost | Negativo  |Realizado| Realizado |
-| EP-004    | Crear cuenta en Ghost con campos del registro vacíos     | Crear Cuenta en Ghost | Negativo  |Realizado|Realizado |
+| EP-004    | Crear cuenta en Ghost con los campos diligenciados correctamente     | Crear Cuenta en Ghost | Positivo  |Realizado|Realizado |
 | EP-005    | Crear pagina sin agregar el titulo de la página     | Crear pagina | Negativo  || Realizado |
 | EP-006    | Crear pagina diligenciado todos los campos correctamente     | Crear pagina | Positivo  || Realizado |
 | EP-007    | Crear tag con campos invalidos     | Gestionar tag | Negativo  |Realizado| Realizado |
@@ -18,7 +18,7 @@
 | EP-014    | Editar post agregando imagen desde unplash     | Editar post | Positivo  || Realizado |
 | EP-015    | Editar post agregando tag creado previamente     | Editar post | Positivo  || Realizado |
 | EP-016    | Crear miembro con campos invalidos     | Crear miembro | Negativo  || Realizado |
-| EP-017    | Crear miembro administrador de manera correcta     | Crear miembro | Positivo  || |
+| EP-017    | Crear miembro administrador de manera correcta     | Crear miembro | Positivo  || Realizado |
 | EP-018    | Crear miembro con campos diligenciados correctamente     | Crear miembro | Positivo  || Realizado |
 | EP-019    | Crear miembros mediante el archivo CSV ingresando en el archivo un correo electronico con formato invalido     | Crear miembro | Negativo  || |
 | EP-020    | Crear dos miembros mediante el archivo CSV     | Crear miembro | Positivo  || Realizado |
