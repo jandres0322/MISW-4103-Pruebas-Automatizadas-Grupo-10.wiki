@@ -19,6 +19,6 @@
 | EP-015    | Editar post agregando tag creado previamente     | Editar post | Positivo  || |
 | EP-016    | Crear miembro con campos invalidos     | Crear miembro | Negativo  || Realizado |
 | EP-017    | Crear miembro administrador de manera correcta     | Crear miembro | Positivo  || |
-| EP-018    | Crear miembro con campos diligenciados correctamente     | Crear miembro | Positivo  || |
+| EP-018    | Crear miembro con campos diligenciados correctamente     | Crear miembro | Positivo  || Realizado |
 | EP-019    | Crear miembros mediante el archivo CSV ingresando en el archivo un correo electronico con formato invalido     | Crear miembro | Negativo  || |
 | EP-020    | Crear dos miembros mediante el archivo CSV     | Crear miembro | Positivo  || |
