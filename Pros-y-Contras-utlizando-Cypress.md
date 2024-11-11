@@ -10,4 +10,18 @@ Cypress es una herramienta de automatización de pruebas de extremo a extremo qu
 
 * Cypress automaticamente cuenta con tiempos de espera, esto permite que los elementos de la página  estén disponibles antes de realizar una acción. Esto reduce significativamente la necesidad de agregar esperas.
 
+* Cypress se ejecuta directamente en el navegador, permite una rápida interacción entre las pruebas y la aplicación bajo pruebas.
+
+* Cypress al realizar la ejecución en el navegador tiene acceso completo al DOM, por lo que facilita la interacción directa con la aplicación web.
+
+## Contras de Cypress
+
+* Cypress solo permite escribir pruebas en JavaScript. Esto se puede considerar una limitante para los equipos que utilicen otros lenguajes de programación
+
+* Cypress soporta Chrome, Firefox, Edge y otros navegadores, pero durante el desarrollo solo se puede ejecutar en un navegador al mismo tiempo.
+
+* Cypress no maneja bien las pruebas que impliquen múltiples pestañas o dominios diferentes.
+
+* Cypress se ejecuta en el navegador y requiere acceso directo al DOM por lo cual consume una cantidad considerable de recursos. Esto puede ser un problema en ambientes de pruebas con limitación de recursos.
+
 * 
