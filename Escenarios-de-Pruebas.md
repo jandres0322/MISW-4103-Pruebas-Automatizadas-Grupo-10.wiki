@@ -2,12 +2,12 @@
 
 | ID        | Escenario               | Funcionalidad                                 | Tipo de escenario  | Estado Kraken  | Estado Cypress  | VRT |
 |-----------|------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------- |-----------|-------|-------|
-| EP-001    | Crear cuenta en Ghost con campos del registro vacíos     | Crear Cuenta en Ghost | Negativo  |  Realizado|Realizado | |
-| EP-002    | Crear cuenta en Ghost con correo electronico invalido     | Crear Cuenta en Ghost | Negativo  |Realizado| Realizado ||
+| EP-001    | Crear cuenta en Ghost con campos del registro vacíos     | Crear Cuenta en Ghost | Negativo  |  Realizado|Realizado | Kraken |
+| EP-002    | Crear cuenta en Ghost con correo electronico invalido     | Crear Cuenta en Ghost | Negativo  |Realizado| Realizado | Kraken |
 | EP-003    | Crear cuenta en Ghost con contraseña menor a 3 caracteres     | Crear Cuenta en Ghost | Negativo  |Realizado| Realizado ||
-| EP-004    | Crear cuenta en Ghost con los campos diligenciados correctamente     | Crear Cuenta en Ghost | Positivo  |Realizado|Realizado ||
-| EP-005    | Crear pagina sin agregar el titulo de la página     | Crear pagina | Negativo  |Realizado| Realizado ||
-| EP-006    | Crear pagina diligenciado todos los campos correctamente     | Crear pagina | Positivo  |Realizado| Realizado ||
+| EP-004    | Crear cuenta en Ghost con los campos diligenciados correctamente     | Crear Cuenta en Ghost | Positivo  |Realizado|Realizado | Kraken  |
+| EP-005    | Crear pagina sin agregar el titulo de la página     | Crear pagina | Negativo  |Realizado| Realizado | Kraken  |
+| EP-006    | Crear pagina diligenciado todos los campos correctamente     | Crear pagina | Positivo  |Realizado| Realizado | Kraken |
 | EP-007    | Crear tag con campos invalidos     | Gestionar tag | Negativo  |Realizado| Realizado ||
 | EP-008    | Crear tag con campo de color invalido     | Gestionar tag | Negativo  |Realizado| Realizado ||
 | EP-009    | Crear tag con los campos diligenciados correctamente     | Gestionar tag | Positivo  |Realizado| Realizado ||
