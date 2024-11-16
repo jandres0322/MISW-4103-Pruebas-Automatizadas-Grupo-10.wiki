@@ -10,6 +10,7 @@
 * El reporte HTML presenta las diferencias de manera visual, utilizando colores y marcas en las áreas modificadas, lo que facilita la identificación de los cambios en la interfaz gráfica de la aplicación.
 
 ## Contra de Kraken
-* 
+
 * Aunque es útil para pruebas visuales, ResembleJS no detecta errores lógicos o funcionales, por lo que el reporte no puede ser usado como la única fuente de validación en una prueba.
+* ResembleJS no tiene capacidad para interpretar el contexto funcional o semántico de las diferencias, lo que significa que el equipo debe decidir si los cambios son importantes o no.
 * El reporte muestra áreas modificadas, pero no ofrece un análisis profundo de las causas o razones detrás de los cambios visuales, lo que puede ser un inconveniente en pruebas más detalladas.
