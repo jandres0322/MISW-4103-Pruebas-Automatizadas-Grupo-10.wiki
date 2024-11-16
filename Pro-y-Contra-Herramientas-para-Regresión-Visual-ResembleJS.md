@@ -1,0 +1,1 @@
+Pro y Contra Herramientas para Regresión Visual ResembleJS
