@@ -5,7 +5,9 @@
 | EP-001    | Crear cuenta en Ghost con campos del registro vacíos     | Crear Cuenta en Ghost | Negativo  |  Realizado|Realizado | Kraken ||
 | EP-002    | Crear cuenta en Ghost con correo electronico invalido     | Crear Cuenta en Ghost | Negativo  |Realizado| Realizado | Kraken ||
 | EP-003    | Crear cuenta en Ghost con contraseña menor a 3 caracteres     | Crear Cuenta en Ghost | Negativo  |Realizado| Realizado |||
-| EP-004    | Crear cuenta en Ghost con los campos diligenciados correctamente     | Crear Cuenta en Ghost | Positivo  |Realizado|Realizado | Kraken  ||
+| EP-004    | Crear cuenta en Ghost con los campos diligenciados correctamente     | Crear Cuenta en Ghost | Positivo  |Realizado|Realizado | Kraken  |[Iddue PAG2C-93](https://uniandes-pruebas-automatizadas-2024-z95djm2g.atlassian.net/browse/PAG2C-93?atlOrigin=eyJpIjoiOWE1NmZmMTU4OWI3NGE2NjhiMTZkMjU0MzJlODYyMzAiLCJwIjoiaiJ9) 
+[Error EP004.pdf](https://github.com/user-attachments/files/17787540/Error.EP004.pdf)
+|
 | EP-005    | Crear pagina sin agregar el titulo de la página     | Crear pagina | Negativo  |Realizado| Realizado | Kraken  ||
 | EP-006    | Crear pagina diligenciado todos los campos correctamente     | Crear pagina | Positivo  |Realizado| Realizado | Kraken | [Issue PAG2C-92](https://uniandes-pruebas-automatizadas-2024-z95djm2g.atlassian.net/browse/PAG2C-92?atlOrigin=eyJpIjoiNjgxNjgwMDdhZDMwNDQ0MWFiMWIxNmFjMWRhMGFjOGEiLCJwIjoiaiJ9) [Error EP006.pdf](https://github.com/user-attachments/files/17787522/Error.EP006.pdf) |
 | EP-007    | Crear tag con campos invalidos     | Gestionar tag | Negativo  |Realizado| Realizado |Cypress||
