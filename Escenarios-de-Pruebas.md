@@ -8,17 +8,17 @@
 | EP-004    | Crear cuenta en Ghost con los campos diligenciados correctamente     | Crear Cuenta en Ghost | Positivo  |Realizado|Realizado | Kraken  |
 | EP-005    | Crear pagina sin agregar el titulo de la página     | Crear pagina | Negativo  |Realizado| Realizado | Kraken  |
 | EP-006    | Crear pagina diligenciado todos los campos correctamente     | Crear pagina | Positivo  |Realizado| Realizado | Kraken |
-| EP-007    | Crear tag con campos invalidos     | Gestionar tag | Negativo  |Realizado| Realizado ||
+| EP-007    | Crear tag con campos invalidos     | Gestionar tag | Negativo  |Realizado| Realizado |Cypress|
 | EP-008    | Crear tag con campo de color invalido     | Gestionar tag | Negativo  |Realizado| Realizado ||
 | EP-009    | Crear tag con los campos diligenciados correctamente     | Gestionar tag | Positivo  |Realizado| Realizado ||
 | EP-010    | Escribir un post sin agregar el titulo del post     | Crear post | Negativo  |Realizado|Realizado |
-| EP-011    | Escribir un post con todos los campos diligenciados pero programado     | Crear post | Positivo  || Realizado ||
+| EP-011    | Escribir un post con todos los campos diligenciados pero programado     | Crear post | Positivo  || Realizado |Cypress|
 | EP-012    | Crear un post con todos los campos diligenciados     | Crear post | Positivo  | Realizado| Realizado ||
 | EP-013    | Escribir un post con todos los campos diligenciados agregando una imagen desde el dispositivo       | Crear post | Positivo |Realizado| Realizado ||
 | EP-014    | Editar post agregando imagen desde unplash     | Editar post | Positivo  || Realizado ||
-| EP-015    | Editar post agregando tag creado previamente     | Editar post | Positivo  || Realizado ||
-| EP-016    | Crear miembro con campos invalidos     | Crear miembro | Negativo  || Realizado ||
+| EP-015    | Editar post agregando tag creado previamente     | Editar post | Positivo  || Realizado |Cypress|
+| EP-016    | Crear miembro con campos invalidos     | Crear miembro | Negativo  || Realizado |Cypress|
 | EP-017    | Crear miembro administrador de manera correcta     | Crear miembro | Positivo  || Realizado ||
-| EP-018    | Crear miembro con campos diligenciados correctamente     | Crear miembro | Positivo  || Realizado ||
+| EP-018    | Crear miembro con campos diligenciados correctamente     | Crear miembro | Positivo  || Realizado |Cypress|
 | EP-019    | Crear miembros mediante el archivo CSV ingresando en el archivo un correo electronico con formato invalido     | Crear miembro | Negativo  || ||
 | EP-020    | Crear dos miembros mediante el archivo CSV     | Crear miembro | Positivo  || Realizado ||
