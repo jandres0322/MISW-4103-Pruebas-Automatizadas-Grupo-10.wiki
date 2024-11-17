@@ -17,7 +17,7 @@
 | EP-013    | Escribir un post con todos los campos diligenciados agregando una imagen desde el dispositivo       | Crear post | Positivo |Realizado| Realizado |||
 | EP-014    | Editar post agregando imagen desde unplash     | Editar post | Positivo  |Realizado| Realizado |||
 | EP-015    | Editar post agregando tag creado previamente     | Editar post | Positivo  |Realizado| Realizado |Cypress||
-| EP-016    | Crear miembro con campos invalidos     | Crear miembro | Negativo  || Realizado |Cypress||
+| EP-016    | Crear miembro con campos invalidos     | Crear miembro | Negativo  |Realizado| Realizado |Cypress||
 | EP-017    | Crear miembro administrador de manera correcta     | Crear miembro | Positivo  || Realizado |||
 | EP-018    | Crear miembro con campos diligenciados correctamente     | Crear miembro | Positivo  || Realizado |Cypress||
 | EP-019    | Crear miembros mediante el archivo CSV ingresando en el archivo un correo electronico con formato invalido     | Crear miembro | Negativo  || |||
