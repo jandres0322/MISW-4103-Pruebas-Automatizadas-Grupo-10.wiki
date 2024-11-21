@@ -16,7 +16,8 @@ Los escenarios descritos a continuación fueron implementados con Kraken. Obtene
 
 Los archivos correspondientes a los escenarios se encuentran en la ruta: data_pools_dinamicos
 
-![image](https://github.com/user-attachments/assets/8ab3ccab-62b2-406c-a2e8-1c8dcfdbf38c)
+![image](https://github.com/user-attachments/assets/7326720f-4c35-4beb-a0b5-2cadd9720d2a)
+
 
 
 # Escenario aleatorio.
