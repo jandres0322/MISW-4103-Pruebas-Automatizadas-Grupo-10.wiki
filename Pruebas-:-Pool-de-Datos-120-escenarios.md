@@ -18,6 +18,24 @@ Los archivos correspondientes a los escenarios se encuentran en la ruta: data_po
 
 ![image](https://github.com/user-attachments/assets/7326720f-4c35-4beb-a0b5-2cadd9720d2a)
 
+# Escenarios de Pruebas: Post
+
+# Escenarios de Pruebas: Post
+
+| **ID** | **Feature** | **Escenario**                                                   |
+|--------|-------------|-----------------------------------------------------------------|
+| 001    | Post        | Creación de post y eliminar                                   |
+| 002    | Post        | Creación y verificación de Post y eliminar                      |
+| 003    | Post        | Eliminar Post                                                  |
+| 004    | Post        | Editar y eliminar Post                                         |
+| 005    | Post        | Despublicar y eliminar Post                                    |
+| 006    | Post        | Creación de Drafts con títulos dinámicos inválidos             |
+| 007    | Post        | Creación de Drafts con el video de YouTube dinámico inválido   |
+| 008    | Post        | Creación de Drafts con el link de Twitter dinámico             |
+| 009    | Post        | Creación de Drafts con el video de Vimeo dinámico              |
+| 010    | Post        | Creación de Drafts con el link de CodePen dinámico             |
+
+
 
 
 # Escenario aleatorio.
