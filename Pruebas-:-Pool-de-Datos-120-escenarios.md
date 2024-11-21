@@ -12,5 +12,13 @@ A continuación se detallan cada una de las estrategias y los escenarios de cada
 # Pool de datos (pseudo) aleatorio dinámico
 ***
 
+Los escenarios descritos a continuación fueron implementados con Kraken. Obtenemos los valores necesarios para las pruebas antes de iniciarlas, lo que nos permite disponer de ellos durante todo el escenario. Esto facilita la comparación de los valores y asegura que los escenarios se ejecuten correctamente.
+
+Los archivos correspondientes a los escenarios se encuentran en la ruta: data_pools_dinamicos
+
+![image](https://github.com/user-attachments/assets/8ab3ccab-62b2-406c-a2e8-1c8dcfdbf38c)
+
+
 # Escenario aleatorio.
 ***
+
