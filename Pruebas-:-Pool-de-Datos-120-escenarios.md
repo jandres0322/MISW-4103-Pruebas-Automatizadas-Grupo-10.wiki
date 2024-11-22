@@ -20,11 +20,11 @@ Los archivos correspondientes a los escenarios se encuentran en la ruta: data_po
 
 ## Escenarios de Pruebas:
 
-| **ID** | **Feature** | **Escenario**                                                   |
-|--------|-------------|-----------------------------------------------------------------|
-| 001    | Member | Crear un nuevo miembro                               |
-| 002    | Member | Creación y verificación de Post y eliminar                      |
-| 003    | Member | Eliminar Post                                                  |
+| **ID** | **Feature** | **Escenario**                                                   |**api** | Estrategia|
+|--------|-------------|-----------------------------------------------------------------|-------------|-------------|
+| 001    | Member | Crear un nuevo miembro                               | Kraken | Mockaroo |
+| 002    | Member | Creación y verificación de Post y eliminar                      |||
+| 003    | Member | Eliminar Post                                                  |||
 
 
 
