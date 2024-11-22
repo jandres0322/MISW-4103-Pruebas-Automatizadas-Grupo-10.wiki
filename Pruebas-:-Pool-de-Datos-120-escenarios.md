@@ -20,7 +20,7 @@ Los archivos correspondientes a los escenarios se encuentran en la ruta: data_po
 
 ## Escenarios de Pruebas:
 
-| **ID** | **Feature** | **Escenario**                                                   |**api** | Estrategia dataPool|
+| **ID** | **Feature** | **Escenario**                                                   |**api** | Generador de datos|
 |--------|-------------|-----------------------------------------------------------------|-------------|-------------|
 | 001    | Member | Crear un nuevo miembro con datos válidos.                               | Kraken | Mockaroo |
 | 002    | Member | Creación y verificación de Post y eliminar                      |||
