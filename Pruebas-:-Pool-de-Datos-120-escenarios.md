@@ -22,7 +22,7 @@ Los archivos correspondientes a los escenarios se encuentran en la ruta: data_po
 
 | **ID** | **Feature** | **Escenario**                                                   |**api** | Estrategia dataPool|
 |--------|-------------|-----------------------------------------------------------------|-------------|-------------|
-| 001    | Member | Crear un nuevo miembro                               | Kraken | Mockaroo |
+| 001    | Member | Crear un nuevo miembro con datos válidos.                               | Kraken | Mockaroo |
 | 002    | Member | Creación y verificación de Post y eliminar                      |||
 | 003    | Member | Eliminar Post                                                  |||
 
