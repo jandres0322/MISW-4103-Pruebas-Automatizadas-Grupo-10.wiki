@@ -18,6 +18,12 @@ Los archivos correspondientes a los escenarios se encuentran en la ruta: data_po
 
 ![image](https://github.com/user-attachments/assets/7326720f-4c35-4beb-a0b5-2cadd9720d2a)
 
+### Apis generadas para data pools
+Las apis utilizadas para las pruebas son las siguientes:
+
+[Para members](https://my.api.mockaroo.com/ghost_member.json?key=e7ea47e0)
+
+
 ## Escenarios de Pruebas:
 
 | **ID** | **Feature** | **Escenario**                                                   |**api** | Generador de datos| Ubicación| Bug reportado en jira|
