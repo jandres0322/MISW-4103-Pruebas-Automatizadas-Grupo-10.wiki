@@ -23,7 +23,7 @@ Los archivos correspondientes a los escenarios se encuentran en la ruta: data_po
 | **ID** | **Feature** | **Escenario**                                                   |**api** | Generador de datos| Ubicación|
 |--------|-------------|-----------------------------------------------------------------|-------------|-------------|-------------|
 | EP-001-DP    | Member | Crear un nuevo miembro con datos válidos.                               | Kraken | Mockaroo |\data_pools_dinamicos\member\EP-001-DP.feature|
-| EP-002-DP  | Member | Creación y verificación de Post y eliminar                      ||||
+| EP-002-DP  | Member | No debe agregar miembro con correo vacío                      |Kraken|Mockaroo |\data_pools_dinamicos\member\EP-002-DP.feature|
 | EP-003-DP    | Member | Eliminar Post                                                  ||||
 
 
