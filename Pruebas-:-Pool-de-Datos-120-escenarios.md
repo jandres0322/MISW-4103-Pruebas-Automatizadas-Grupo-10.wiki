@@ -37,7 +37,7 @@ Las apis utilizadas para las pruebas son las siguientes:
 | EP-006-DP    | Tags | Crear tags con datos correctos                                                  |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-006-DP.feature| |
 | EP-007-DP    | Tags | No debe agregar tags con name vacío                                        |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-007-DP.feature| |
 | EP-008-DP    | Tags | No debe agregar tags con descripción mayor a 500 caracteres                                       |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-008-DP.feature| |
-| EP-009-DP    | Tags | No debe agregar tags con datos peligrosos en name                                       |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-009-DP.feature| |
+| EP-009-DP    | Tags | No debe agregar tags con datos peligrosos en name                                       |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-009-DP.feature| [Jira](https://uniandes-pruebas-automatizadas-2024-z95djm2g.atlassian.net/browse/PAG2C-97?atlOrigin=eyJpIjoiZmQyNWJmMjZmNWM3NGY0ZWJmOGJkMzlkODI3M2NmNmEiLCJwIjoiaiJ9)  [HU-Restricción de datos peligrosos en la creación de tags..pdf](https://github.com/user-attachments/files/17882019/HU-Restriccion.de.datos.peligrosos.en.la.creacion.de.tags.pdf)|
 
 
 
