@@ -20,11 +20,11 @@ Los archivos correspondientes a los escenarios se encuentran en la ruta: data_po
 
 ## Escenarios de Pruebas:
 
-| **ID** | **Feature** | **Escenario**                                                   |**api** | Generador de datos|
-|--------|-------------|-----------------------------------------------------------------|-------------|-------------|
-| 001    | Member | Crear un nuevo miembro con datos válidos.                               | Kraken | Mockaroo |
-| 002    | Member | Creación y verificación de Post y eliminar                      |||
-| 003    | Member | Eliminar Post                                                  |||
+| **ID** | **Feature** | **Escenario**                                                   |**api** | Generador de datos| Ubicación|
+|--------|-------------|-----------------------------------------------------------------|-------------|-------------|-------------|
+| EP-001-DP    | Member | Crear un nuevo miembro con datos válidos.                               | Kraken | Mockaroo |kraken\features\data_pools_dinamicos\member\EP-001-DP.feature|
+| EP-002-DP  | Member | Creación y verificación de Post y eliminar                      ||||
+| EP-003-DP    | Member | Eliminar Post                                                  ||||
 
 
 
