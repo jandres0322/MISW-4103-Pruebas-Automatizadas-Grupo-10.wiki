@@ -25,7 +25,7 @@ Los archivos correspondientes a los escenarios se encuentran en la ruta: data_po
 | EP-001-DP    | Member | Crear un nuevo miembro con datos válidos.                               | Kraken | Mockaroo |\data_pools_dinamicos\member\EP-001-DP.feature|
 | EP-002-DP  | Member | No debe agregar miembro con correo vacío                      |Kraken|Mockaroo |\data_pools_dinamicos\member\EP-002-DP.feature|
 | EP-003-DP    | Member | No debe agregar miembro con correo en un formato no permitido                                                  |Kraken|Mockaroo |\data_pools_dinamicos\member\EP-003-DP.feature|
-
+| EP-004-DP    | Member | No debe agregar miembro con nota mayor a 500 caracteres                                                  |Kraken|Mockaroo |\data_pools_dinamicos\member\EP-004-DP.feature|
 
 
 
