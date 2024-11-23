@@ -27,6 +27,7 @@ Los archivos correspondientes a los escenarios se encuentran en la ruta: data_po
 | EP-003-DP    | Member | No debe agregar miembro con correo en un formato no permitido                                                  |Kraken|Mockaroo |\data_pools_dinamicos\member\EP-003-DP.feature||
 | EP-004-DP    | Member | No debe agregar miembro con nota mayor a 500 caracteres                                                  |Kraken|Mockaroo |\data_pools_dinamicos\member\EP-004-DP.feature||
 | EP-005-DP    | Member | No debe agregar miembro con datos peligrosos en name                                                  |Kraken|Mockaroo |\data_pools_dinamicos\member\EP-005-DP.feature| [Jira](https://uniandes-pruebas-automatizadas-2024-z95djm2g.atlassian.net/browse/PAG2C-96?atlOrigin=eyJpIjoiMzM0MTA3MWIyMDRmNGQ5YjgyMzU4OWI1MmI0ZjdjMTAiLCJwIjoiaiJ9) [HU-Registro-Comandos-Peligrosos-Miembro.pdf](https://github.com/user-attachments/files/17880186/HU-Registro-Comandos-Peligrosos-Miembro.pdf)|
+| EP-006-DP    | Member | Crear tags con datos correctos                                                  |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-006-DP.feature| |
 
 
 
