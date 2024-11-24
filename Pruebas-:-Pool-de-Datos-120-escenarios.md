@@ -47,6 +47,7 @@ Las apis utilizadas para las pruebas son las siguientes:
 | EP-014-DP    | Tags Meta Data | No debe agregar tags en Meta Data con datos peligrosos en title |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-014-DP.feature| |
 | EP-015-DP    | Tags Meta Data | Debe agregar tags en Meta Data con datos vacío en title |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-015-DP.feature| |
 | EP-016-DP    | Tags Meta Data | Debe agregar tags en Meta Data con datos vacío en rul |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-016-DP.feature| |
+| EP-017-DP    | Tags Meta Data | En editar del tag, con nombre de tag vacío,  debe presentar el mensaje de error  en pantalla:'You must specify a name for the tag.' |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-017-DP.feature| |
 
 # Escenario aleatorio.
 ***
