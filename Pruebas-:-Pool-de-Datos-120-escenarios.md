@@ -45,6 +45,7 @@ Las apis utilizadas para las pruebas son las siguientes:
 | EP-012-DP    | Tags Meta Data | Crear tags y Meta Data con Meta title mayor a 77 caracteres                                            |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-012-DP.feature| [Jira](https://uniandes-pruebas-automatizadas-2024-z95djm2g.atlassian.net/browse/PAG2C-98?atlOrigin=eyJpIjoiOTEzYjIxNzAwNDhhNDY2YWIwMDA0OGFlMjYyZDk5N2MiLCJwIjoiaiJ9) [HU-Mensaje predeterminado para límite de caracteres en Meta title.pdf](https://github.com/user-attachments/files/17891837/HU-Mensaje.predeterminado.para.limite.de.caracteres.en.Meta.title.pdf)|
 | EP-013-DP    | Tags Meta Data | Crear tags y Meta Data con Url sin formato https                                               |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-013-DP.feature| |
 | EP-014-DP    | Tags Meta Data | No debe agregar tags en Meta Data con datos peligrosos en title |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-014-DP.feature| |
+| EP-015-DP    | Tags Meta Data | Debe agregar tags en Meta Data con datos vacío en title |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-014-DP.feature| |
 
 # Escenario aleatorio.
 ***
