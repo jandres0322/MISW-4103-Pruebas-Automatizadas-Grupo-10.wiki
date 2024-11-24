@@ -1,3 +1,11 @@
+Se construyeron 120 escenarios implementado 3 estrategias de generación de datos :
+
+* (i) pool de datos a-priori
+* (ii) pool de datos (pseudo) aleatorio dinámico
+* (iii) escenario aleatorio.
+
+
+
 # Estrategia de pool de datos a-priori
 
 Para la estrategia se utilizo la herramienta Mackaroo, permite crear y generar pools de datos con anticipación generando un archivo .json con los datos requeridos para la ejecución de los escenarios correspondientes.
