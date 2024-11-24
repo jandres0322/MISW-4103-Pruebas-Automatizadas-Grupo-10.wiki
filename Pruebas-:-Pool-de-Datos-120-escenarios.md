@@ -25,6 +25,8 @@ Las apis utilizadas para las pruebas son las siguientes:
 
 [Para Tags](https://my.api.mockaroo.com/ghost_tags.json?key=e7ea47e0)
 
+[Para Tags con Meta Data](https://my.api.mockaroo.com/ghost_tags_meta.json?key=e7ea47e0)
+
 ## Escenarios de Pruebas:
 
 | **ID** | **Feature** | **Escenario**                                                   |**api** | Generador de datos| Ubicación| Bug reportado en jira|
