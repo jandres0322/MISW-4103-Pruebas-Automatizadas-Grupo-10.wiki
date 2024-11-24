@@ -49,7 +49,7 @@ Las apis utilizadas para las pruebas son las siguientes:
 | EP-016-DP    | Tags Meta Data | Debe agregar tags en Meta Data con datos vacío en rul |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-016-DP.feature| |
 | EP-017-DP    | Tags Meta Data | En editar del tag, con nombre de tag vacío,  debe presentar el mensaje de error  en pantalla:'You must specify a name for the tag.' |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-017-DP.feature| |
 | EP-018-DP    | Tags Meta Data | En editar del tag, con nombre de tag mayor a 191,  debe presentar el mensaje de error  en pantalla:'Tag names cannot be longer than 191 characters.' |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-018-DP.feature| |
-
+| EP-019-DP    | Tags Meta Data | En editar del tag, con nombre de tag entre 1 -190,  debe dejar editar |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-019-DP.feature| |
 
 # Escenario aleatorio.
 ***
