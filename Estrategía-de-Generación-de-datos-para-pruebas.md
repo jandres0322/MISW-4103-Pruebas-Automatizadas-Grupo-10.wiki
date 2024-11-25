@@ -115,3 +115,12 @@ Las apis utilizadas para las pruebas son las siguientes:
 
 
 # Estrategia de pool de datos aleatorios
+
+**pool de datos (pseudo)**
+
+Para la funcionalidad de Tags con Kraken, generando variables por medio de Faker y reutilizando estas variables dentro de algunos de los escenarios.
+
+### Escenarios Realizados en Kraken
+| **ID** | **Feature** | **Escenario**                                                   |**api** | Generador de datos| Ubicación| Bug reportado en jira|
+|--------|-------------|-----------------------------------------------------------------|-------------|-------------|-------------|-------------|
+| EP-031-DP    | Member | Crear un nuevo miembro con datos válidos.                               | Kraken | FAcker |\data_aleatoreos\tags\EP-031-DP.feature||
