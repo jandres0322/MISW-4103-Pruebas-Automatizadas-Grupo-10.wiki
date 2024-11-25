@@ -14,6 +14,31 @@ Para la estrategia se utilizo la herramienta Mackaroo, permite crear y generar p
 
 Los archivos JSON son descargados y adjuntados la carpeta `cypress/cypress/fixtures/data`.
 
+### Escenarios de prueba
+### Escenarios Realizados en Cypress
+| ID        | Escenario                                                   | Funcionalidad     | Tipo de escenario  | Errores encontrados (Id de las incidencias) |
+|-----------|-------------------------------------------------------------|-------------------|---------------------|---------------------------------------------|
+| EP-001    | Crear cuenta en Ghost con campos del registro vacíos         | Crear Cuenta en Ghost | Negativo            |                                             |
+| EP-002    | Crear cuenta en Ghost con correo electrónico inválido        | Crear Cuenta en Ghost | Negativo            |                                             |
+| EP-003    | Crear cuenta en Ghost con contraseña menor a 3 caracteres    | Crear Cuenta en Ghost | Negativo            |                                             |
+| EP-004    | Crear cuenta en Ghost con los campos diligenciados correctamente | Crear Cuenta en Ghost | Positivo         |                                             |
+| EP-005    | Crear página sin agregar el título de la página              | Crear página       | Negativo            |                                             |
+| EP-006    | Crear página diligenciando todos los campos correctamente    | Crear página       | Positivo            |                                             |
+| EP-007    | Crear tag con campos inválidos                               | Gestionar tag      | Negativo            |                                             |
+| EP-008    | Crear tag con campo de color inválido                        | Gestionar tag      | Negativo            |                                             |
+| EP-009    | Crear tag con los campos diligenciados correctamente         | Gestionar tag      | Positivo            |                                             |
+| EP-010    | Escribir un post sin agregar el título del post              | Crear post         | Negativo            | [[#PAG2C-99] Validación del campo _Excerpt_ en la creación de páginas.pdf](https://github.com/user-attachments/files/17896989/PAG2C-99.Validacion.del.campo._Excerpt_.en.la.creacion.de.paginas.pdf)                                            |
+| EP-011    | Escribir un post con todos los campos diligenciados pero programado | Crear post   | Positivo            |                                           |
+| EP-012    | Crear un post con todos los campos diligenciados             | Crear post         | Positivo            |                                           |
+| EP-013    | Escribir un post con todos los campos diligenciados agregando una imagen desde el dispositivo | Crear post | Positivo |                                             |
+| EP-014    | Editar post agregando imagen desde Unsplash                  | Editar post        | Positivo            |                                             |
+| EP-015    | Editar post agregando tag creado previamente                 | Editar post        | Positivo            |  [[#PAG2C-102] Error _Unknown Error_ al intentar publicar un post.pdf](https://github.com/user-attachments/files/17896977/PAG2C-102.Error._Unknown.Error_.al.intentar.publicar.un.post.pdf)                                             |
+| EP-016    | Crear miembro con campos inválidos                           | Crear miembro      | Negativo            |                                             |
+| EP-017    | Crear miembro administrador de manera correcta               | Crear miembro      | Positivo            |                                             |
+| EP-018    | Crear miembro con campos diligenciados correctamente         | Crear miembro      | Positivo            |                                             |
+| EP-019    | Crear miembros mediante el archivo CSV ingresando en el archivo un correo electrónico con formato inválido | Crear miembro | Negativo | |
+| EP-020    | Crear dos miembros mediante el archivo CSV                   | Crear miembro      | Positivo            |                                             |
+
 
 # Estrategia de pool de datos pseudoAleatoriosDinámico
 
