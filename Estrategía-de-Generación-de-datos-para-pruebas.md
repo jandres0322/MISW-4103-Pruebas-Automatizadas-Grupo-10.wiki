@@ -52,11 +52,11 @@ Las apis utilizadas para las pruebas son las siguientes:
 | EP-014-DP    | Tags Meta Data | No debe agregar tags en Meta Data con datos peligrosos en title |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-014-DP.feature| [Jira](https://uniandes-pruebas-automatizadas-2024-z95djm2g.atlassian.net/browse/PAG2C-100?atlOrigin=eyJpIjoiMzMxZDMzOTJiNDk4NDNiOWJjMmJjZWQ5ZjVlNzA3ZDgiLCJwIjoiaiJ9) [HU- Restringir la adición de tags con datos peligrosos en el campo title.pdf](https://github.com/user-attachments/files/17895658/HU-.Restringir.la.adicion.de.tags.con.datos.peligrosos.en.el.campo.title.pdf)|
 | EP-015-DP    | Tags Meta Data | Debe agregar tags en Meta Data con datos vacío en title |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-015-DP.feature| |
 | EP-016-DP    | Tags Meta Data | Debe agregar tags en Meta Data con datos vacío en rul |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-016-DP.feature| |
-| EP-017-DP    | Tags Meta Data | En editar del tag, con nombre de tag vacío,  debe presentar el mensaje de error  en pantalla:'You must specify a name for the tag.' |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-017-DP.feature| |
-| EP-018-DP    | Tags Meta Data | En editar del tag, con nombre de tag mayor a 191,  debe presentar el mensaje de error  en pantalla:'Tag names cannot be longer than 191 characters.' |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-018-DP.feature| |
-| EP-019-DP    | Tags Meta Data | En editar del tag, con nombre de tag entre 1 -190,  debe dejar editar |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-019-DP.feature| |
-| EP-020-DP    | Tags Meta Data | En editar del tag, con slug mayor a 191 caracteres , debe presentar el mensaje de error  en pantalla:'URL cannot be longer than 191 characters.' |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-020-DP.feature| |
-| EP-021-DP    | Tags Meta Data | En editar del tag, con descripción mayor a 500 caracteres , debe presentar el mensaje de error en pantalla:'Description cannot be longer than 500 characters.' |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-021-DP.feature| |
+| EP-017-DP    | Tags  | En editar del tag, con nombre de tag vacío,  debe presentar el mensaje de error  en pantalla:'You must specify a name for the tag.' |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-017-DP.feature| |
+| EP-018-DP    | Tags  | En editar del tag, con nombre de tag mayor a 191,  debe presentar el mensaje de error  en pantalla:'Tag names cannot be longer than 191 characters.' |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-018-DP.feature| |
+| EP-019-DP    | Tags  | En editar del tag, con nombre de tag entre 1 -190,  debe dejar editar |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-019-DP.feature| |
+| EP-020-DP    | Tags  | En editar del tag, con slug mayor a 191 caracteres , debe presentar el mensaje de error  en pantalla:'URL cannot be longer than 191 characters.' |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-020-DP.feature| |
+| EP-021-DP    | Tags | En editar del tag, con descripción mayor a 500 caracteres , debe presentar el mensaje de error en pantalla:'Description cannot be longer than 500 characters.' |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-021-DP.feature| |
 
 
 # Estrategia de pool de datos aleatorios
