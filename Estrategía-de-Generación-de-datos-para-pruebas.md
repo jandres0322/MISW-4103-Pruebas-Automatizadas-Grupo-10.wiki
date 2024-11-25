@@ -64,5 +64,5 @@ Las apis utilizadas para las pruebas son las siguientes:
 | EP-026-DP    | Tags Meta Data | En editar del tag y en Meta Data, con dato vacio en Meta descripcion, debe dejarlo editar.  |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-026-DP.feature| |
 | EP-027-DP    | Tags Meta Data | En editar del tag y en Meta Data, con dato vacio en Meta Canonical URL, debe dejarlo editar.  |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-027-DP.feature| |
 | EP-028-DP    | Tags Meta Data | En editar del tag y en Meta Data, con dato no url en Meta Canonical URL, debe mostrar un mensaje de dato no valido: 'The url should be a valid url'.  |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-028-DP.feature| |
-
+| EP-029-DP    | Tags Meta Data | En editar del tag y en Meta Data, con dato url mayor a 300 en Meta Canonical URL, debe mostrar un mensaje de dato no valido: 'The url should be a valid url'.  |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-029-DP.feature| |
 # Estrategia de pool de datos aleatorios
