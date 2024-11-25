@@ -32,6 +32,26 @@ Las apis utilizadas para las pruebas son las siguientes:
 
 [Para Tags con Meta Data](https://my.api.mockaroo.com/ghost_tags_meta.json?key=e7ea47e0)
 
+**Configuración de Ejecución**
+   
+   Abre el archivo properties.json y cambia las credenciales: url, username, y password según tu configuración de ambiente.
+   
+**Ejecutar pruebas**
+
+   Abrir el archivos properties.json y cambiar las credenciales: url, username y password según haya configurado el ambiente.
+
+   Para ejecutar las pruebas con Kraken, utiliza el siguiente comando en tu terminal gitbash:
+  ```bash
+   ./node_modules/kraken-node/bin/kraken-node run
+   ```
+
+   Ejecutar los escenarios de forma individual de la siguiente manera: 
+
+   ```bash
+   ./node_modules/kraken-node/bin/kraken-node run EP-001-DP.feature --properties=properties.json
+   ```
+
+
 ## Escenarios de Pruebas:
 
 | **ID** | **Feature** | **Escenario**                                                   |**api** | Generador de datos| Ubicación| Bug reportado en jira|
