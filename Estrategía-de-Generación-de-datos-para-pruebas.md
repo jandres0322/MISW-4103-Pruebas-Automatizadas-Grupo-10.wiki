@@ -57,6 +57,8 @@ Las apis utilizadas para las pruebas son las siguientes:
 | EP-019-DP    | Tags  | En editar del tag, con nombre de tag entre 1 -190,  debe dejar editar |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-019-DP.feature| |
 | EP-020-DP    | Tags  | En editar del tag, con slug mayor a 191 caracteres , debe presentar el mensaje de error  en pantalla:'URL cannot be longer than 191 characters.' |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-020-DP.feature| |
 | EP-021-DP    | Tags | En editar del tag, con descripción mayor a 500 caracteres , debe presentar el mensaje de error en pantalla:'Description cannot be longer than 500 characters.' |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-021-DP.feature| |
+| EP-022-DP    | Tags Meta Data | En editar del tag y en Meta Data, con datos vacío en Meta title |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-022-DP.feature| |
+
 
 
 # Estrategia de pool de datos aleatorios
