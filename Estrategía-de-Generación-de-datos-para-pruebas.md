@@ -58,6 +58,7 @@ Las apis utilizadas para las pruebas son las siguientes:
 | EP-020-DP    | Tags  | En editar del tag, con slug mayor a 191 caracteres , debe presentar el mensaje de error  en pantalla:'URL cannot be longer than 191 characters.' |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-020-DP.feature| |
 | EP-021-DP    | Tags | En editar del tag, con descripción mayor a 500 caracteres , debe presentar el mensaje de error en pantalla:'Description cannot be longer than 500 characters.' |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-021-DP.feature| |
 | EP-022-DP    | Tags Meta Data | En editar del tag y en Meta Data, con datos vacío en Meta title |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-022-DP.feature| |
+| EP-023-DP    | Tags Meta Data | En editar del tag y en Meta Data, con datos con mas de 300 catracteres en Meta title, debe presetnar el mensaje:'Meta Title cannot be longer than 300 characters.'  |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-023-DP.feature| |
 
 
 
