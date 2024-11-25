@@ -62,7 +62,7 @@ Las apis utilizadas para las pruebas son las siguientes:
 | EP-024-DP    | Tags Meta Data | En editar del tag y en Meta Data, con datos con mas de 500 catracteres en Meta descripcion, debe presetnar el mensaje:'Meta Description cannot be longer than 500 characters..'  |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-024-DP.feature| |
 | EP-025-DP    | Tags Meta Data | En editar del tag y en Meta Data, con datos entre 1 y 500 catracteres en Meta descripcion, debe dejarlo editar.'  |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-025-DP.feature| |
 | EP-026-DP    | Tags Meta Data | En editar del tag y en Meta Data, con dato vacio en Meta descripcion, debe dejarlo editar.  |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-026-DP.feature| |
-
+| EP-027-DP    | Tags Meta Data | En editar del tag y en Meta Data, con dato vacio en Meta Canonical URL, debe dejarlo editar.  |Kraken|Mockaroo |\data_pools_dinamicos\tags\EP-027-DP.feature| |
 
 
 # Estrategia de pool de datos aleatorios
