@@ -152,4 +152,5 @@ Para la funcionalidad de Tags con Kraken, generando variables por medio de Faker
 |--------|-------------|-----------------------------------------------------------------|-------------|-------------|-------------|-------------|
 | EP-031-DP    | Tags | Crear un tag                          | Kraken | Facker |\data_aleatoreos\tags\EP-031-DP.feature||
 | EP-032-DP    | Tags | Editar tag                                        |Kraken| Facker |\data_aleatoreos\tags\EP-032-DP.feature| |
-| EP-033-DP    | Tags | Crear tag con slug aleatorio válido                                        |Kraken| Facker |\data_aleatoreos\tags\EP-033-DP.feature| |
+| EP-033-DP    | Tags | Crear tag con slug vacio y campos aleatorio válido                                        |Kraken| Facker |\data_aleatoreos\tags\EP-033-DP.feature| |
+| EP-034-DP    | Tags | Crear tag con note vacio y campos aleatorio válido                                        |Kraken| Facker |\data_aleatoreos\tags\EP-034-DP.feature| |
